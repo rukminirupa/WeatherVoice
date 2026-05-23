@@ -192,13 +192,6 @@ Configure TTS languages in `TextToSpeechManager.kt`. The app automatically detec
 
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
 
-## 👨‍💻 Developer
-
-**Your Name**
-- GitHub: [@sabadusaiganeshreddy](https://github.com/sabadusaiganeshreddy)
-- LinkedIn: [saiganeshreddysabadu](https://linkedin.com/in/saiganeshreddysabadu)
-- Email: sgr92111@gmail.com
-
 ## 🙏 Acknowledgments
 
 - [OpenWeatherMap](https://openweathermap.org/) for weather API
